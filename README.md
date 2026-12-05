@@ -2,7 +2,7 @@
 
 Software engineer in Tel Aviv. ~10 years building with TypeScript, Node, React, and cloud infrastructure. Founding engineer at a stealth startup and consultant at Dash42. Previously senior engineer at LayerX Security (acquired by Akamai) and FUSE Autotech (acquired by Fullpath), founding engineer at Upword.
 
-Currently focused on coding agents and AI tooling—building with Grok (Grok API, Grok Build, Grok Bot).
+Currently focused on coding agents and AI tooling, building with Grok (Grok API, Grok Build, Grok Bot) and Claude.
 
 ## Recent Contributions
 
@@ -11,11 +11,6 @@ Currently focused on coding agents and AI tooling—building with Grok (Grok API
 - [Vercel Labs Deepsec triage exports](https://github.com/vercel-labs/deepsec/pull/71)
 - [Docker Hardened Images scanner report](https://github.com/docker-hardened-images/catalog/issues/628)
 - [Docker Scout CLI panic report](https://github.com/docker/scout-cli/issues/247)
-
-## Projects
-
-- [trump-or-not](https://github.com/ohadstoller/trump-or-not) — news bot (being moved to Grok)
-- [recording-parts-queue](https://github.com/ohadstoller/recording-parts-queue) — STT/FFmpeg processing queue
 
 ## Writing
 
